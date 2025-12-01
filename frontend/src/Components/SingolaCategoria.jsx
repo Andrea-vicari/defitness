@@ -84,7 +84,7 @@ console.log(array); // Output: [{ id: 1, name: 'John' }, { id: 3, name: 'Doe' }]
 				{tuttiAllenamentiCopy.map((e) => {
                 return (
 			  
-			   <div className="card mb-3" >
+			   <div className="card mb-3" key={e}>
 				  <div className="card-body">
 					<h5 className="card-title">{e.name}</h5>
 					<h6 className="card-subtitle mb-2 text-body-secondary">{e.category}</h6>

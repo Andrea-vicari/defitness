@@ -23,7 +23,7 @@ function App() {
 
   return (
     <React.Fragment>
-      <NavbarFixedTop />
+      
       <ScrollToTop>
         <Routes>
             <Route path="/" element={<Homepage />} />

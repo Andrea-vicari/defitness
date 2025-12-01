@@ -2,7 +2,7 @@
 {
   "name": "3/4 Sit-Up",
   "force": "pull",
-  "level": "beginner",
+  "level": "principiante",
   "mechanic": "compound",
   "equipment": "body only",
   "primaryMuscles": ["abdominals"],
@@ -14,7 +14,7 @@
     "At the top of the contraction your torso should be perpendicular to the ground. Reverse the motion, going only ¾ of the way down.",
     "Repeat for the recommended amount of repetitions."
   ],
-  "category": "strength"
+  "category": "forza"
 },
 {
   "name": "Ab Crunch Machine",
@@ -32,12 +32,12 @@
     "After a second pause, slowly return to the starting position as you breathe in.",
     "Repeat the movement for the prescribed amount of repetitions."
   ],
-  "category": "strength"
+  "category": "forza"
 },
 {
   "name": "Ankle Circles",
   "force": "pull",
-  "level": "beginner",
+  "level": "principiante",
   "mechanic": "isolation",
   "equipment": null,
   "primaryMuscles": [

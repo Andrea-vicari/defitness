@@ -1,6 +1,10 @@
 import React from 'react'
 import { useSelector } from 'react-redux'
 import { Link } from 'react-router-dom'
+import AllenamentoSpecifico from "../assets/images/AllenamentoSpecifico.jpg"
+import AllenamentoSpecifico2 from "../assets/images/AllenamentoSpecifico2.jpg"
+import ScegliLivello from "../assets/images/ScegliLivello.jpg"
+import MenuBasso from '../Components/MenuBasso';
 
 function ScegliIntro() {
 
@@ -13,38 +17,35 @@ function ScegliIntro() {
 
     return (
         <React.Fragment>
-            <section id="services" className={"py-3" + " " + bgType + " " + textType}>
+		<MenuBasso />
+				<div className="container mt-5">
+					<div className="card mb-3">
+					  <img src={AllenamentoSpecifico} className="card-img-top" alt="..." />
+					  <div className="card-body">
+						<h5 className="card-title">Scegli allenamenti per categoria</h5>
+					    <Link href="#" className="btn btn-outline-primary" to="/scegli-categoria-page">Inizia ora</Link>
+					  </div>
 
-                <div className="container">
+					</div>
+					<div className="card mb-3">
+					  <img src={AllenamentoSpecifico2} className="card-img-top" alt="..." />
+					  <div className="card-body">
+						<h5 className="card-title">Scegli allenamenti specifici</h5>
+					    <Link href="#" className="btn btn-outline-primary" to="/scegli-categoria-page">Inizia ora</Link>
+					  </div>
 
-                    
-                    <div className="row services mt-5 pt-5">
-                        <Link className="col-sm-3 item text-center" to="/scegli-categoria-page">
-                        
-                            <div className="icon bg-primary">
-                                <i className="bi bi-clipboard2-check"></i>
-                                
-                            </div>
-                            <h3 className="text-black">Categoria</h3>
-                            
-                            <p>Scelgli allenamento per categoria</p>
-                        </Link>
-						<hr/>
-						<div className="col-sm-3 item text-center">
-                            <div className="icon bg-primary">
-                                <i className="bi bi-bar-chart"></i>
-                                
-                            </div>
-                            <h3>Livello</h3>
-                            <p>Scelgli allenamento per livello</p>
-                        </div>
-                        
-                    </div>
+					</div>
+					
+					<div className="card mb-3">
+					  <img src={ScegliLivello} className="card-img-top" alt="..." />
+					  <div className="card-body">
+						<h5 className="card-title">Scegli allenamenti per livello</h5>
+					    <a href="#" className="btn btn-outline-primary">Inizia ora</a>
+					  </div>
 
-
-                </div>
-
-            </section>
+					</div>
+				</div>
+				
 
         </React.Fragment>
     )
